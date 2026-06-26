@@ -1,3 +1,28 @@
+---
+type: Assessment
+title: "Open Knowledge Format: An Independent Convergence on Markdown as a Knowledge Substrate"
+description: A comparison and assessment of Google Cloud's Open Knowledge Format (OKF) from a local-first agent-memory (Living Memory) perspective.
+tags:
+  - open-knowledge-format
+  - okf
+  - knowledge-management
+  - ai-agents
+  - agent-memory
+  - living-memory
+  - markdown
+  - yaml-frontmatter
+  - local-first
+  - data-sovereignty
+  - knowledge-graph
+  - obsidian
+  - mcp
+  - vendor-neutral
+  - google-cloud
+author: Nadi Adatepe
+okf_version: "0.1"
+timestamp: "2026-06-26T00:00:00+00:00"
+---
+
 # Open Knowledge Format: An Independent Convergence on Markdown as a Knowledge Substrate
 
 *A comparison and assessment of Google Cloud's OKF, from the perspective of a local-first agent-memory project — why we are aligning our format to it, while skipping its cloud pipeline.*
